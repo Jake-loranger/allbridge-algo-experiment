@@ -1,0 +1,31 @@
+{
+    "name": "allbridge-sol-to-alg-bridge",
+    "version": "1.0.0",
+    "description": "Bridge USDC from Solana to Algorand using Allbridge Core SDK",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "start": "ts-node src/index.ts",
+        "dev": "ts-node src/index.ts"
+    },
+    "keywords": [
+        "allbridge",
+        "solana",
+        "algorand",
+        "bridge",
+        "usdc"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "@allbridge/bridge-core-sdk": "^3.28.0",
+        "@solana/web3.js": "^1.95.0",
+        "bs58": "^5.0.0",
+        "dotenv": "^16.4.5"
+    },
+    "devDependencies": {
+        "@types/node": "^20.11.0",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.3.3"
+    }
+}
